@@ -6,17 +6,20 @@
 
 :root.theme-dark,
 .theme-dark {
+  --font-family: 'IBM Plex mono', monospace;
   --background-color: #000028;
   --background-image: url('../images/cover-image-dark.png');
   --text-color: #f1b2ce;
   --accent-color: #ff0070;
   --title-color: #db00ff;
   --title-shadow-color: #ff0070;
+  --footer-title-shadow: 2px 2px 0 #ff0070;
   --section-title-color: #ff0070;
   --decor-color: #ff0070;
   --decor-text-color: #000028;
   --link-shadow-color: #ff0070;
   --button-hover-color: rgb(255 0 112 / 40%);
+  --rec-display: block;
 }
 
 .theme-dark .page {
