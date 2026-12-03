@@ -1,0 +1,1 @@
+https://github.com/Migamma/slozhno-sosredotochitsya-ad.git
