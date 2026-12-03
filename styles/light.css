@@ -5,6 +5,7 @@
 */
 
 :root.theme-light {
+  --font-family: 'IBM Plex mono', monospace;
   --background-color: #fff1f7;
   --background-image: url('../images/cover-image-light.png');
   --text-color: #353430;
@@ -25,6 +26,7 @@
 
 @media (prefers-color-scheme: light) {
   :root {
+    --font-family: 'IBM Plex mono', monospace;
     --background-color: #fff1f7;
     --background-image: url('../images/cover-image-light.png');
     --text-color: #353430;
