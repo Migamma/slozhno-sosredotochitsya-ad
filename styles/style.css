@@ -1,4 +1,4 @@
-/* Основные стили проекта. Это стили для темы, которую вы верстаете первой. */
+/* Основные стили проекта */
 
 .page {
   min-inline-size: 375px;
@@ -291,7 +291,7 @@
 
   .content-section {
     display: grid;
-    grid-template-columns: 236px 1fr;
+    grid-template-columns: minmax(0, 1fr) minmax(0, 2fr);
     gap: 20px;
   }
 
@@ -345,7 +345,8 @@
 }
 
 @media (min-width: 1024px) {
-  .header {
+  .header,
+  .footer {
     min-block-size: 768px;
   }
 
@@ -374,9 +375,5 @@
     display: grid;
     grid-template-columns: repeat(3, 1fr);
     gap: 20px;
-  }
-
-  .footer {
-    min-block-size: 768px;
   }
 }
